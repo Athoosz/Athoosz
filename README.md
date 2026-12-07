@@ -1,58 +1,61 @@
-<p align="center">
-  <img src="img/logo.png" width="100" height="100" />
-</p>
- <div  align="left"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="250" alt="coding-time" src="code.gif">
-    <h2 align="left">💎 Linguagens e Tecnologias</h2>
-    <br>
-    <img align="center" height="30" width="40" alt="c#-icon" src="https://skillicons.dev/icons?i=cs">
-    <img align="center" height="30" width="40" alt="html-icon" src="https://skillicons.dev/icons?i=html">
-    <img align="center" height="30" width="40" alt="css-icon" src="https://skillicons.dev/icons?i=css">
-    <img align="center" height="30" width="40" alt="js-icon" src="https://skillicons.dev/icons?i=js">
-    <img align="center" height="30" width="40" alt="bootstrap-icon" src="https://skillicons.dev/icons?i=bootstrap">
-    <img align="center" height="30" width="40" alt="mysql-icon" src="https://skillicons.dev/icons?i=mysql">
-    <img align="center" height="30" width="40" alt="java-icon" src="https://skillicons.dev/icons?i=java">
-    <img align="center" height="30" width="40" alt="spring-icon" src="https://skillicons.dev/icons?i=spring">
-    <img align="center" height="30" width="40" alt="tailwind-icon" src="https://skillicons.dev/icons?i=tailwind">
-   </div>
-   
- <div  align="left"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="250" alt="coding-time" src="code.gif">
-    <h2 align="left">🎲 Tecnologias que estou aprendendo</h2>
-      <br>
-    <img align="center" height="30" width="40" alt="c-icon" src="https://skillicons.dev/icons?i=c">
-    <img align="center" height="30" width="40" alt="react-icon" src="https://skillicons.dev/icons?i=react">
-    
-   </div>
+<div align="center">
 
- <div style="display: inline_block"><br>
- <h2 align="left">🎬 Social Media</h2>
-     <br>
-    <a href = "https://www.linkedin.com/in/athosmrfonseca/">
-      <img align="center" width="30" src="https://skillicons.dev/icons?i=linkedin">
-    </a>
-    <a href = "https://www.behance.net/Athooss">
-      <img align="center" width="30" src="img/behance-1.svg">
-    </a>
+<img src="img/penguin.svg" width="440" alt="Pinguim em pixel art digitando em um computador" />
+
+# Olá, eu sou o Athos 👋
+
+<i>Formando em Engenharia de Software e desenvolvedor fullstack. Tenho experiência com desenvolvimento back-end, APIs REST e integrações, além de front-end e design de interfaces, que apresento no meu Behance. Também trabalho com agentes de IA e automações.</i>
+
+<a href="https://www.linkedin.com/in/athosmrfonseca/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.behance.net/Athooss"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+
 </div>
 
- <div  align="left"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="250" alt="coding-time" src="code.gif">
-    <h2 align="left">📊 Github Stats </h2>
-      <br>
-    <div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Athoosz&show_icons=true&count_private=true&hide_border=true&title_color=025CED&icon_color=025CED&text_color=ffff&bg_color=0d1117" alt="Athoosz github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athoosz&layout=compact&hide_border=true&title_color=025CED&text_color=ffff&bg_color=0d1117" />
-   </div>
-   </div>
+---
 
-<br>
+## 🛠️ Back-end e Banco de Dados
 
+<p>
+  <img alt="C#" src="https://skillicons.dev/icons?i=cs" height="36" />
+  <img alt=".NET" src="https://skillicons.dev/icons?i=dotnet" height="36" />
+  <img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="36" />
+  <img alt="Java" src="https://skillicons.dev/icons?i=java" height="36" />
+  <img alt="Spring" src="https://skillicons.dev/icons?i=spring" height="36" />
+  <img alt="MySQL" src="https://skillicons.dev/icons?i=mysql" height="36" />
+</p>
 
+## 🎨 Front-end e Design
 
+<p>
+  <img alt="JavaScript" src="https://skillicons.dev/icons?i=js" height="36" />
+  <img alt="React" src="https://skillicons.dev/icons?i=react" height="36" />
+  <img alt="TypeScript" src="https://skillicons.dev/icons?i=ts" height="36" />
+  <img alt="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind" height="36" />
+  <img alt="Bootstrap" src="https://skillicons.dev/icons?i=bootstrap" height="36" />
+  <img alt="Figma" src="https://skillicons.dev/icons?i=figma" height="36" />
+</p>
 
+## 🤖 Agentes e IA
 
+<p>
+  <img alt="Python" src="https://skillicons.dev/icons?i=python" height="36" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="36" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="36" />
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="36" />
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="36" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" height="36" />
+</p>
 
+Trabalho com agentes de IA e automações.
+
+## 🧰 Ferramentas
+
+<p>
+  <img alt="Git" src="https://skillicons.dev/icons?i=git" height="36" />
+  <img alt="GitLab" src="https://skillicons.dev/icons?i=gitlab" height="36" />
+  <img alt="Bitbucket" src="https://skillicons.dev/icons?i=bitbucket" height="36" />
+  <img alt="Docker" src="https://skillicons.dev/icons?i=docker" height="36" />
+  <img alt="Jira" src="https://skillicons.dev/icons?i=jira" height="36" />
+  <img alt="Trello" src="https://skillicons.dev/icons?i=trello" height="36" />
+  <img alt="Sentry" src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" height="36" />
+</p>
