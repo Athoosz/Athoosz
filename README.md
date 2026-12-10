@@ -22,10 +22,10 @@
   <img alt="Java" src="https://skillicons.dev/icons?i=java" height="36" />
   <img alt="Spring" src="https://skillicons.dev/icons?i=spring" height="36" />
   <img alt="Node.js" src="https://skillicons.dev/icons?i=nodejs" height="36" />
-  <img alt="REST API" src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" height="36" />
   <img alt="MySQL" src="https://skillicons.dev/icons?i=mysql" height="36" />
   <img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" height="36" />
   <img alt="Oracle PL/SQL" src="https://img.shields.io/badge/Oracle%20PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="36" />
+  <img alt="REST API" src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" height="36" />
 </p>
 
 ## 🎨 Front-end e Design
